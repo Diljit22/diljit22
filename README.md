@@ -1,6 +1,6 @@
 <h1 align="center">Diljit Singh</h1>
 <p align="center">
-  Currently a Go based SWE · Research‑level mathematics · Interested in Quant & ML
+  Full‑stack developer · Research‑level mathematics · Interested in Quant & ML
 </p>
 
 <p align="center">
@@ -22,15 +22,23 @@
 * **Project Euler** - top 1 % worldwide (username **DilSingh**)  
 * **Presentations** - 5 research talks & 18 graduate seminars ([full list](https://github.com/Diljit22/Presentations))  
 * **Gillet Memorial Fund Award** - top graduating math major, 2018
+* **LeetCode** - about 1,100 problems solved
 
 ## Select Projects
 
 Quantitative finance projects
 
-* [OptPricing](https://diljit22.github.io/optpricing/) - Python library pricing option contracts, valuing rates, investigating implied volatility; features 15+ derivative models and advanced numerical algorithms
-* [forecast_vol](https://github.com/Diljit22/forecast_vol) - Attention‑based pipeline forecasting minute‑level volatility
-* [stochCalc](https://github.com/Diljit22/stochCalc) - Symbolic & numeric calculus for Stochastic Differential Equation systems
-* [RMBS](https://github.com/Diljit22/rmbs) - Waterfall analytics for residential MBS structures
+* [OptPricing](https://github.com/Diljit22/optpricing) - Python library for European and American option pricing, bond pricing, calibration, and implied volatility. 17 models and 10 numerical methods, published on PyPI.
+  * [Live dashboard](https://optpricing.streamlit.app/) · [PyPI](https://pypi.org/project/optpricing/) · [Documentation](https://diljit22.github.io/optpricing/)
+  * In the project's QuantLib validation table, Heston's absolute price error is at most 5e-10.
+* [forecast_vol](https://github.com/Diljit22/forecast_vol) - Minute‑level realized‑volatility forecasting pipeline comparing persistence, HAR‑style, and HAR‑MLP forecasts
+* [stoch](https://github.com/Diljit22/stoch) - Python library for stochastic processes, SDE solvers, and symbolic stochastic calculus
+* [RMBS](https://github.com/Diljit22/rmbs) - Sequential-pay RMBS structuring demo in Python.
+
+Software engineering and AI projects
+
+* [needle-in-haystack-qa](https://github.com/Diljit22/needle-in-haystack-qa) - Question answering over a 1GB Wikipedia XML dump using hybrid search and a tool‑calling agent with citation grounding; 123/130 (94.6%) on a held‑out set
+* [movie_api](https://github.com/Diljit22/movie_api) - Microservices‑based movie browsing application built with FastAPI, PostgreSQL, Redis, and Docker
 
 Some number theory projects
 
@@ -47,7 +55,7 @@ Python | Go | C++
 NumPy | Pandas | SciPy | Numba/Cython | TensorFlow | PyTorch | scikit‑Learn | Optuna | Polars
 
 > Backend/Infra:
-gRPC, REST APIs, Kafka, SQL, NoSQL, Redis, GCP, Docker, Git, Unix/Linux
+Spanner, gRPC, REST APIs, Kafka, SQL, NoSQL, Redis, GCP, Docker, Git, Unix/Linux
 
 > Quant: 
 Stochastic Calculus | PDE Approximations | Variance Reduction Methods | Monte Carlo Simulation | Lattice Methods
